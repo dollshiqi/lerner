@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>德语学习资源平台 - Deutsch Lerner</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🇩🇪 德语学习资源平台</h1>
+            <p class="subtitle">Deutsch Lerner - 为初学者精心整理的德语学习资源</p>
+        </div>
+    </header>
+
+    <nav class="filter-nav">
+        <div class="container">
+            <button class="filter-btn active" data-category="all">全部资源</button>
+            <button class="filter-btn" data-category="textbook">教材书籍</button>
+            <button class="filter-btn" data-category="online-course">在线课程</button>
+            <button class="filter-btn" data-category="app">学习应用</button>
+            <button class="filter-btn" data-category="website">网站工具</button>
+            <button class="filter-btn" data-category="reading">阅读材料</button>
+            <button class="filter-btn" data-category="listening">听力资源</button>
+            <button class="filter-btn" data-category="video">视频频道</button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="search-section">
+            <input type="text" id="searchInput" placeholder="搜索资源名称或描述...">
+        </section>
+
+        <!-- 教材书籍 -->
+        <section class="resource-category" data-category="textbook">
+            <h2>📚 教材书籍</h2>
+            <div class="resource-grid">
+                <div class="resource-card">
+                    <h3>《新求精德语强化教程》</h3>
+                    <p class="level">适合等级：A1-B2</p>
+                    <p class="description">国内高校广泛使用的德语教材，系统全面，配有练习册和听力材料。</p>
+                    <p class="source"><strong>出版社：</strong>同济大学出版社</p>
+                    <a href="#" class="resource-link">了解更多</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>《当代大学德语》</h3>
+                    <p class="level">适合等级：A1-C1</p>
+                    <p class="description">配套完整，包含学生用书、练习手册、教师手册等，适合系统学习。</p>
+                    <p class="source"><strong>出版社：</strong>外语教学与研究出版社</p>
+                    <a href="#" class="resource-link">了解更多</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Menschen (人教版)</h3>
+                    <p class="level">适合等级：A1-B1</p>
+                    <p class="description">德国Hueber出版社出品，注重交际能力培养，配套数字学习资源丰富。</p>
+                    <p class="source"><strong>出版社：</strong>Hueber Verlag</p>
+                    <a href="#" class="resource-link">了解更多</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Netzwerk Neu (新网络)</h3>
+                    <p class="level">适合等级：A1-B1</p>
+                    <p class="description">现代化的德语教材，内容贴近日常生活，适合自学和课堂教学。</p>
+                    <p class="source"><strong>出版社：</strong>Ernst Klett Sprachen</p>
+                    <a href="#" class="resource-link">了解更多</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Begegnungen (相遇)</h3>
+                    <p class="level">适合等级：A1-C1</p>
+                    <p class="description">以交际为导向的德语教材，语法讲解清晰，练习系统。</p>
+                    <p class="source"><strong>出版社：</strong>Schubert Verlag</p>
+                    <a href="#" class="resource-link">了解更多</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 在线课程 -->
+        <section class="resource-category" data-category="online-course">
+            <h2>🎓 在线课程平台</h2>
+            <div class="resource-grid">
+                <div class="resource-card">
+                    <h3>Deutsche Welle - Deutsch Lernen</h3>
+                    <p class="level">适合等级：A1-C1</p>
+                    <p class="description">德国之声提供的免费德语学习课程，包含Nicos Weg、Harry系列等优质课程。</p>
+                    <p class="source"><strong>网址：</strong>dw.com/de/deutsch-lernen</p>
+                    <a href="#" class="resource-link">访问网站</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Goethe-Institut (歌德学院)</h3>
+                    <p class="level">适合等级：A1-C2</p>
+                    <p class="description">官方德语教学机构，提供在线课程和丰富的学习材料。</p>
+                    <p class="source"><strong>网址：</strong>goethe.de/learn-german</p>
+                    <a href="#" class="resource-link">访问网站</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Deutsch Akademie 在线课程</h3>
+                    <p class="level">适合等级：A1-C1</p>
+                    <p class="description">免费的德语语法和词汇练习，超过20000道练习题。</p>
+                    <p class="source"><strong>网址：</strong>deutsch-akademie.de</p>
+                    <a href="#" class="resource-link">访问网站</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Lingoda 在线德语课程</h3>
+                    <p class="level">适合等级：A1-C2</p>
+                    <p class="description">提供小班在线直播课程，母语教师授课，灵活时间安排。</p>
+                    <p class="source"><strong>网址：</strong>lingoda.com</p>
+                    <a href="#" class="resource-link">访问网站</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 学习应用 -->
+        <section class="resource-category" data-category="app">
+            <h2>📱 学习应用</h2>
+            <div class="resource-grid">
+                <div class="resource-card">
+                    <h3>Duolingo (多邻国)</h3>
+                    <p class="level">适合等级：A1-A2</p>
+                    <p class="description">游戏化学习体验，适合入门和日常练习，提供系统的德语课程。</p>
+                    <p class="source"><strong>平台：</strong>iOS / Android / Web</p>
+                    <a href="#" class="resource-link">下载应用</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Babbel</h3>
+                    <p class="level">适合等级：A1-B2</p>
+                    <p class="description">专业的语言学习应用，课程设计科学，注重实用会话。</p>
+                    <p class="source"><strong>平台：</strong>iOS / Android / Web</p>
+                    <a href="#" class="resource-link">下载应用</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Anki</h3>
+                    <p class="level">适合等级：全等级</p>
+                    <p class="description">强大的间隔重复记忆工具，可下载德语词汇卡片套装。</p>
+                    <p class="source"><strong>平台：</strong>iOS / Android / Windows / Mac</p>
+                    <a href="#" class="resource-link">下载应用</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Busuu</h3>
+                    <p class="level">适合等级：A1-B2</p>
+                    <p class="description">提供完整的德语课程，包含语法讲解、词汇学习和口语练习。</p>
+                    <p class="source"><strong>平台：</strong>iOS / Android / Web</p>
+                    <a href="#" class="resource-link">下载应用</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Memrise</h3>
+                    <p class="level">适合等级：A1-B1</p>
+                    <p class="description">结合记忆科学的词汇学习应用，包含大量用户创建的德语课程。</p>
+                    <p class="source"><strong>平台：</strong>iOS / Android / Web</p>
+                    <a href="#" class="resource-link">下载应用</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Drops</h3>
+                    <p class="level">适合等级：A1-A2</p>
+                    <p class="description">视觉化词汇学习，每天5分钟快速学习，界面精美。</p>
+                    <p class="source"><strong>平台：</strong>iOS / Android</p>
+                    <a href="#" class="resource-link">下载应用</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 网站工具 -->
+        <section class="resource-category" data-category="website">
+            <h2>🌐 网站工具</h2>
+            <div class="resource-grid">
+                <div class="resource-card">
+                    <h3>PONS 在线词典</h3>
+                    <p class="level">适合等级：全等级</p>
+                    <p class="description">权威的德语在线词典，提供详细的词汇释义、例句和发音。</p>
+                    <p class="source"><strong>网址：</strong>de.pons.com</p>
+                    <a href="#" class="resource-link">访问网站</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>LEO 词典</h3>
+                    <p class="level">适合等级：全等级</p>
+                    <p class="description">德国人常用的在线词典，包含论坛功能，可以讨论语言问题。</p>
+                    <p class="source"><strong>网址：</strong>dict.leo.org</p>
+                    <a href="#" class="resource-link">访问网站</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Duden 在线词典</h3>
+                    <p class="level">适合等级：B1及以上</p>
+                    <p class="description">德语权威词典，提供正确的拼写、语法和词源信息。</p>
+                    <p class="source"><strong>网址：</strong>duden.de</p>
+                    <a href="#" class="resource-link">访问网站</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Reverso Context</h3>
+                    <p class="level">适合等级：全等级</p>
+                    <p class="description">提供真实语境下的翻译例句，帮助理解词汇实际用法。</p>
+                    <p class="source"><strong>网址：</strong>context.reverso.net</p>
+                    <a href="#" class="resource-link">访问网站</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Linguee</h3>
+                    <p class="level">适合等级：全等级</p>
+                    <p class="description">双语词典和翻译搜索引擎，提供大量真实翻译例句。</p>
+                    <p class="source"><strong>网址：</strong>linguee.com</p>
+                    <a href="#" class="resource-link">访问网站</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Verbformen 动词变位</h3>
+                    <p class="level">适合等级：A1及以上</p>
+                    <p class="description">专门的德语动词变位查询工具，包含所有时态和语态。</p>
+                    <p class="source"><strong>网址：</strong>verbformen.de</p>
+                    <a href="#" class="resource-link">访问网站</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 阅读材料 -->
+        <section class="resource-category" data-category="reading">
+            <h2>📖 阅读材料</h2>
+            <div class="resource-grid">
+                <div class="resource-card">
+                    <h3>Deutsch Perfekt 杂志</h3>
+                    <p class="level">适合等级：A2-C1</p>
+                    <p class="description">专为德语学习者设计的月刊，分为轻松(Leicht)、中级(Mittel)、高级(Schwer)三个版本。</p>
+                    <p class="source"><strong>出版社：</strong>Spotlight Verlag</p>
+                    <a href="#" class="resource-link">订阅杂志</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Nachrichtenleicht (简易新闻)</h3>
+                    <p class="level">适合等级：A2-B1</p>
+                    <p class="description">德国之声提供的简化版新闻，语速较慢，配有文本和音频。</p>
+                    <p class="source"><strong>网址：</strong>nachrichtenleicht.de</p>
+                    <a href="#" class="resource-link">访问网站</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Deutsch Lerner Blog</h3>
+                    <p class="level">适合等级：A2-B2</p>
+                    <p class="description">为德语学习者撰写的博客文章，涵盖德国文化、语言学习技巧等。</p>
+                    <p class="source"><strong>网址：</strong>deutschlernerblog.de</p>
+                    <a href="#" class="resource-link">访问网站</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Graded Reader 分级读物</h3>
+                    <p class="level">适合等级：A1-B2</p>
+                    <p class="description">包括Hueber、Cornelsen等出版社的德语分级读物系列。</p>
+                    <p class="source"><strong>出版社：</strong>多家德语教材出版社</p>
+                    <a href="#" class="resource-link">了解更多</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Spiegel Online (明镜周刊在线版)</h3>
+                    <p class="level">适合等级：B2及以上</p>
+                    <p class="description">德国权威新闻网站，适合高级学习者阅读真实德语新闻。</p>
+                    <p class="source"><strong>网址：</strong>spiegel.de</p>
+                    <a href="#" class="resource-link">访问网站</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Project Gutenberg DE</h3>
+                    <p class="level">适合等级：B2及以上</p>
+                    <p class="description">免费的德语经典文学作品电子书库。</p>
+                    <p class="source"><strong>网址：</strong>gutenberg.spiegel.de</p>
+                    <a href="#" class="resource-link">访问网站</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 听力资源 -->
+        <section class="resource-category" data-category="listening">
+            <h2>🎧 听力资源</h2>
+            <div class="resource-grid">
+                <div class="resource-card">
+                    <h3>Slow German Podcast</h3>
+                    <p class="level">适合等级：A2-B1</p>
+                    <p class="description">Annik Rubens创办的慢速德语播客，配有文本材料。</p>
+                    <p class="source"><strong>平台：</strong>slowgerman.com / 各大播客平台</p>
+                    <a href="#" class="resource-link">收听播客</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Coffee Break German</h3>
+                    <p class="level">适合等级：A1-B1</p>
+                    <p class="description">系统的德语学习播客，由浅入深，每集15-20分钟。</p>
+                    <p class="source"><strong>平台：</strong>各大播客平台</p>
+                    <a href="#" class="resource-link">收听播客</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Easy German Podcast</h3>
+                    <p class="level">适合等级：A2-B2</p>
+                    <p class="description">真实日常德语对话，讨论德国文化和生活话题。</p>
+                    <p class="source"><strong>平台：</strong>easygerman.fm / 各大播客平台</p>
+                    <a href="#" class="resource-link">收听播客</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Warum nicht? (为何不呢？)</h3>
+                    <p class="level">适合等级：A1-B1</p>
+                    <p class="description">德国之声制作的音频课程，以故事形式学习德语。</p>
+                    <p class="source"><strong>来源：</strong>Deutsche Welle</p>
+                    <a href="#" class="resource-link">收听课程</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Deutschlandfunk (德国广播电台)</h3>
+                    <p class="level">适合等级：B2及以上</p>
+                    <p class="description">德国公共广播电台，提供新闻、文化、科学等多种节目。</p>
+                    <p class="source"><strong>网址：</strong>deutschlandfunk.de</p>
+                    <a href="#" class="resource-link">收听电台</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Hörspiel (广播剧)</h3>
+                    <p class="level">适合等级：B1及以上</p>
+                    <p class="description">德语广播剧资源，可在ARD、ZDF等平台免费收听。</p>
+                    <p class="source"><strong>平台：</strong>ARD Audiothek / Spotify</p>
+                    <a href="#" class="resource-link">收听广播剧</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 视频频道 -->
+        <section class="resource-category" data-category="video">
+            <h2>🎬 视频频道</h2>
+            <div class="resource-grid">
+                <div class="resource-card">
+                    <h3>Easy German (YouTube)</h3>
+                    <p class="level">适合等级：A2-B2</p>
+                    <p class="description">街头采访形式的德语学习视频，配有德英双语字幕。</p>
+                    <p class="source"><strong>平台：</strong>YouTube - Easy German</p>
+                    <a href="#" class="resource-link">观看视频</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Nicos Weg (尼科之路)</h3>
+                    <p class="level">适合等级：A1-B1</p>
+                    <p class="description">德国之声制作的德语学习剧集，分A1、A2、B1三个级别。</p>
+                    <p class="source"><strong>平台：</strong>Deutsche Welle 官网 / YouTube</p>
+                    <a href="#" class="resource-link">观看剧集</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Deutsch Happen</h3>
+                    <p class="level">适合等级：A2-B2</p>
+                    <p class="description">生动有趣的德语语法和词汇讲解视频。</p>
+                    <p class="source"><strong>平台：</strong>YouTube - Deutsch Happen</p>
+                    <a href="#" class="resource-link">观看视频</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Dein Sprachcoach</h3>
+                    <p class="level">适合等级：A2-C1</p>
+                    <p class="description">Maria老师的德语教学频道，讲解清晰，内容丰富。</p>
+                    <p class="source"><strong>平台：</strong>YouTube - Dein Sprachcoach</p>
+                    <a href="#" class="resource-link">观看视频</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Learn German with Anja</h3>
+                    <p class="level">适合等级：A1-B2</p>
+                    <p class="description">系统的德语语法和词汇教学视频，适合初学者。</p>
+                    <p class="source"><strong>平台：</strong>YouTube - Learn German with Anja</p>
+                    <a href="#" class="resource-link">观看视频</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Get Germanized</h3>
+                    <p class="level">适合等级：A2-C1</p>
+                    <p class="description">介绍德国文化、语言学习技巧和日常用语的频道。</p>
+                    <p class="source"><strong>平台：</strong>YouTube - Get Germanized</p>
+                    <a href="#" class="resource-link">观看视频</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>ZDF Mediathek (德国二台媒体库)</h3>
+                    <p class="level">适合等级：B1及以上</p>
+                    <p class="description">德国公共电视台，提供新闻、纪录片、电视剧等丰富内容。</p>
+                    <p class="source"><strong>网址：</strong>zdf.de</p>
+                    <a href="#" class="resource-link">访问网站</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Deutsch Lerner 德语学习资源平台 | 为德语初学者精心整理</p>
+            <p>提示：建议从A1等级的资源开始，循序渐进地学习。</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
